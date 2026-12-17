@@ -1,7 +1,7 @@
 {
  "schema": "awesome-hub/tool@v3",
  "domain": "agents",
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "tools": [
   {
    "id": "opencode",
@@ -7876,6 +7876,1059 @@
    "health": "active",
    "agent_score": 0,
    "url": "https://github.com/e2b-dev/awesome-ai-agents"
+  },
+  {
+   "id": "hindsight",
+   "name": "Hindsight",
+   "kind": "framework",
+   "source": {
+    "repo": "https://github.com/hindsightai/hindsight",
+    "homepage": "https://hindsight.ai/oss"
+   },
+   "summary": {
+    "en": "Self-improving agent memory layer that learns from interactions and integrates via MCP and API.",
+    "zh-TW": "會持續從互動中學習的 agent 記憶層，支援 MCP 與 API 整合"
+   },
+   "tasks": [
+    "infra.memory"
+   ],
+   "interfaces": [
+    "library",
+    "mcp",
+    "http-api"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": true
+   },
+   "github": {
+    "stars": 74517,
+    "last_push": "2026-12-17",
+    "created_at": "2025-10-30",
+    "latest_release": "v1.3.2",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Hindsight: Agent Memory That Learns"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/hindsightai/hindsight",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-10 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/hindsightai/hindsight"
+  },
+  {
+   "id": "planning-with-files",
+   "name": "planning-with-files",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/OthmanAdi/planning-with-files",
+    "homepage": "https://planningwithfiles.tech/"
+   },
+   "summary": {
+    "en": "Manus-style Markdown planning skill for AI coding agents: persists plans, findings, and progress in files and re-injects state across turns.",
+    "zh-TW": "Manus 風格的 Markdown 規劃 skill：強制 agent 把計畫、發現與進度寫進檔案，每輪自動重新注入上下文"
+   },
+   "tasks": [
+    "agent.skills"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 28648,
+    "last_push": "2026-12-17",
+    "created_at": "2026-01-03",
+    "latest_release": "v3.33.0",
+    "archived": false,
+    "language": "Shell",
+    "license_detected": "MIT",
+    "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/OthmanAdi/planning-with-files",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-29 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/OthmanAdi/planning-with-files"
+  },
+  {
+   "id": "skillspector",
+   "name": "SkillSpector",
+   "kind": "cli",
+   "source": {
+    "repo": "https://github.com/NVIDIA/SkillSpector",
+    "homepage": "https://docs.nvidia.com/skills/scanning-agent-skills"
+   },
+   "summary": {
+    "en": "Security scanner by NVIDIA for AI agent skills that detects vulnerabilities, prompt injections, and malicious patterns.",
+    "zh-TW": "NVIDIA 開源的 AI agent skill 安全掃描器，用來偵測漏洞、惡意模式與供應鏈風險"
+   },
+   "tasks": [
+    "agent.skills"
+   ],
+   "interfaces": [
+    "cli"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 29966,
+    "last_push": "2026-12-17",
+    "created_at": "2026-03-21",
+    "latest_release": "v2.14.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-10-29 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/NVIDIA/SkillSpector"
+  },
+  {
+   "id": "cloudflare-security-audit-skill",
+   "name": "security-audit-skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/cloudflare/security-audit-skill"
+   },
+   "summary": {
+    "en": "Cloudflare coding-agent skill for multi-phase security audits with independent read-only reviewers and cross-checked findings.",
+    "zh-TW": "Cloudflare 開源的多階段資安稽核 skill：每個程式單元配唯讀 reviewer，再由獨立 checker 交叉驗證"
+   },
+   "tasks": [
+    "agent.skills"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 88560,
+    "last_push": "2026-12-17",
+    "created_at": "2026-06-18",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-11 software-dev); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/cloudflare/security-audit-skill"
+  },
+  {
+   "id": "tokeneconomizer",
+   "name": "TokenEconomizer",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/microsoft/TokenEconomizer"
+   },
+   "summary": {
+    "en": "Microsoft experience-driven black-box cost control for coding agents (Claude Code, Codex) that reuses repo experience to cut SWE-Bench token costs by 18–31%.",
+    "zh-TW": "Microsoft 開源的 coding agent 成本控制工具：讓 Claude Code／Codex 記住 repo 經驗，降低重複探索的 token 消耗"
+   },
+   "tasks": [
+    "infra.context"
+   ],
+   "interfaces": [
+    "library",
+    "plugin"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 9392,
+    "last_push": "2026-12-17",
+    "created_at": "2026-10-13",
+    "latest_release": "v0.1.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Experience-Driven Black-Box Cost Control for Coding Agents"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-01 software-dev); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/microsoft/TokenEconomizer"
+  },
+  {
+   "id": "agent-browser",
+   "name": "agent-browser",
+   "kind": "cli",
+   "source": {
+    "repo": "https://github.com/vercel-labs/agent-browser",
+    "homepage": "https://agent-browser.dev"
+   },
+   "summary": {
+    "en": "Browser automation CLI built by Vercel Labs specifically for AI agents.",
+    "zh-TW": "Vercel Labs 專為 AI agent 打造的瀏覽器自動化 CLI"
+   },
+   "tasks": [
+    "infra.browser"
+   ],
+   "interfaces": [
+    "cli"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 56465,
+    "last_push": "2026-12-17",
+    "created_at": "2026-01-11",
+    "latest_release": "v0.45.1",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "Apache-2.0",
+    "description": "Browser automation CLI for AI agents"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-15 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/vercel-labs/agent-browser"
+  },
+  {
+   "id": "opensandbox",
+   "name": "OpenSandbox",
+   "kind": "framework",
+   "source": {
+    "repo": "https://github.com/opensandbox-group/OpenSandbox",
+    "homepage": "https://open-sandbox.ai"
+   },
+   "summary": {
+    "en": "Self-hosted, fast, and extensible sandbox runtime for isolating AI agent execution (Kubernetes & MCP support).",
+    "zh-TW": "可自架、快速且可擴充的 AI agent 隔離執行沙盒（支援 Kubernetes 與 MCP）"
+   },
+   "tasks": [
+    "infra.sandbox"
+   ],
+   "interfaces": [
+    "cli",
+    "http-api",
+    "mcp"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": true
+   },
+   "github": {
+    "stars": 18499,
+    "last_push": "2026-12-17",
+    "created_at": "2025-12-17",
+    "latest_release": "release-1.3.1",
+    "archived": false,
+    "language": "Go",
+    "license_detected": "Apache-2.0",
+    "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/opensandbox-group/OpenSandbox",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-15 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/opensandbox-group/OpenSandbox"
+  },
+  {
+   "id": "skillshare",
+   "name": "skillshare",
+   "kind": "cli",
+   "source": {
+    "repo": "https://github.com/runkids/skillshare",
+    "homepage": "https://skillshare.runkids.cc"
+   },
+   "summary": {
+    "en": "CLI to sync skills, agents, MCP configs, and plugins across all AI CLI tools (Claude Code, Codex, etc.) with one command.",
+    "zh-TW": "一行指令把 skills、agents、MCP 與 plugins 同步到所有 AI CLI 工具的管理 CLI"
+   },
+   "tasks": [
+    "agent.skills"
+   ],
+   "interfaces": [
+    "cli"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 3758,
+    "last_push": "2026-12-17",
+    "created_at": "2026-01-14",
+    "latest_release": "v0.38.7",
+    "archived": false,
+    "language": "Go",
+    "license_detected": "MIT",
+    "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/runkids/skillshare",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-17 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/runkids/skillshare"
+  },
+  {
+   "id": "craft-anything",
+   "name": "Craft Anything",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/storytold/craft-anything"
+   },
+   "summary": {
+    "en": "Agent toolkit and workflow for understanding how any software works and crafting your own clean implementation.",
+    "zh-TW": "幫助 coding agent 理解既有軟體運作原理並重構打造自家版本的工具組"
+   },
+   "tasks": [
+    "agent.skills"
+   ],
+   "interfaces": [
+    "agent-skill",
+    "cli"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 53623,
+    "last_push": "2026-12-17",
+    "created_at": "2026-10-31",
+    "latest_release": "v0.7.0",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "Apache-2.0",
+    "description": "Craft Anything: understand how any software works, and craft your own."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/storytold/craft-anything",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-04 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/storytold/craft-anything"
+  },
+  {
+   "id": "janestreet-agent-skills",
+   "name": "Jane Street agent_skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/janestreet/agent_skills"
+   },
+   "summary": {
+    "en": "Official repository of agent skills published by Jane Street.",
+    "zh-TW": "Jane Street 官方公開的 agent skills 合集"
+   },
+   "tasks": [
+    "agent.skills"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 20224,
+    "last_push": "2026-11-30",
+    "created_at": "2026-11-03",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "MIT",
+    "description": "Agent skills"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/janestreet/agent_skills",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-12 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/janestreet/agent_skills"
+  },
+  {
+   "id": "last30days-skill",
+   "name": "last30days-skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/mvanhorn/last30days-skill"
+   },
+   "summary": {
+    "en": "Agentic social research skill (/last30days) that gathers and synthesizes the last 30 days of discussions across Reddit, X, YouTube, HN, and GitHub.",
+    "zh-TW": "/last30days 研究 skill：彙整過去 30 天 Reddit、X、YouTube、HN 與 GitHub 上的社群討論與趨勢"
+   },
+   "tasks": [
+    "agent.research"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 85362,
+    "last_push": "2026-12-17",
+    "created_at": "2026-01-23",
+    "latest_release": "v4.10.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-19 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+   "id": "open-code-review",
+   "name": "open-code-review",
+   "kind": "cli",
+   "source": {
+    "repo": "https://github.com/alibaba/open-code-review",
+    "homepage": "https://open-codereview.ai"
+   },
+   "summary": {
+    "en": "Alibaba’s open-source AI code review CLI: reads git diffs and uses tool-using agents to produce line-by-line reviews.",
+    "zh-TW": "阿里內部實戰兩年的 AI code review CLI 開源版：讀 git diff 並由具工具呼叫能力的 agent 產出逐行審查意見"
+   },
+   "tasks": [
+    "agent.coding"
+   ],
+   "interfaces": [
+    "cli"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 59583,
+    "last_push": "2026-12-17",
+    "created_at": "2026-05-18",
+    "latest_release": "v1.14.15",
+    "archived": false,
+    "language": "Go",
+    "license_detected": "Apache-2.0",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/alibaba/open-code-review",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-26 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/alibaba/open-code-review"
+  },
+  {
+   "id": "jcode",
+   "name": "jcode",
+   "kind": "cli",
+   "source": {
+    "repo": "https://github.com/1jehuang/jcode",
+    "homepage": "https://jcode.sh"
+   },
+   "summary": {
+    "en": "High-performance Rust coding-agent harness designed to run dozens of headless agent sessions concurrently with minimal RAM and built-in Swarm coordination.",
+    "zh-TW": "用 Rust 寫的高效能 coding agent harness，主打極低記憶體同時跑幾十個並行 agent 並內建 Swarm 協調"
+   },
+   "tasks": [
+    "agent.coding"
+   ],
+   "interfaces": [
+    "cli"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 22668,
+    "last_push": "2026-12-17",
+    "created_at": "2026-01-05",
+    "latest_release": "v1.10.0",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "MIT",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/1jehuang/jcode",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-25 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/1jehuang/jcode"
+  },
+  {
+   "id": "paseo",
+   "name": "Paseo",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/getpaseo/paseo",
+    "homepage": "https://paseo.sh"
+   },
+   "summary": {
+    "en": "Unified interface for orchestrating multiple coding agents (Claude Code, Codex, Copilot, OpenCode) from desktop, mobile, web, and CLI.",
+    "zh-TW": "從桌面、手機、網頁與 CLI 統一調度多個 coding agents（Claude Code、Codex、OpenCode 等）的控制介面"
+   },
+   "tasks": [
+    "agent.orchestration"
+   ],
+   "interfaces": [
+    "desktop-app",
+    "web-app",
+    "cli"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 28326,
+    "last_push": "2026-12-17",
+    "created_at": "2025-10-13",
+    "latest_release": "v0.21.6",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "NOASSERTION",
+    "description": "Orchestrate multiple coding agents from desktop and mobile"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/getpaseo/paseo",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-12 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/getpaseo/paseo"
+  },
+  {
+   "id": "worktrunk",
+   "name": "Worktrunk",
+   "kind": "cli",
+   "source": {
+    "repo": "https://github.com/max-sixty/worktrunk",
+    "homepage": "https://worktrunk.dev"
+   },
+   "summary": {
+    "en": "Git worktree management CLI built for parallel AI coding agent workflows, with hooks and copy-on-write build caching.",
+    "zh-TW": "專為並行 AI coding agent 設計的 git worktree 管理 CLI，支援 hooks 與 copy-on-write 建置快取"
+   },
+   "tasks": [
+    "agent.orchestration"
+   ],
+   "interfaces": [
+    "cli"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 13069,
+    "last_push": "2026-12-17",
+    "created_at": "2025-10-17",
+    "latest_release": "v0.85.1",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "Apache-2.0",
+    "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/max-sixty/worktrunk",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-07 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "agents",
+   "domains": [
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/max-sixty/worktrunk"
   }
  ]
 }

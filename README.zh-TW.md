@@ -4,7 +4,7 @@
 
 **寫程式的 agent、harness、skill，以及底下的電腦操作、瀏覽器、記憶、沙盒與評測**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-101-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--11--30-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-116-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/更新-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [English](README.md)
 
@@ -30,8 +30,8 @@
 <a id="want"></a>
 ## 我想要…
 
-- **Agent 本體** — [寫程式的 agent](#task-agent-coding) (8) · [個人／常駐助理](#task-agent-personal) (9) · [Harness 與 agent 框架](#task-agent-framework) (12) · [多 agent 協作與控制台](#task-agent-orchestration) (17) · [迴圈與工作流程](#task-agent-workflow) (6) · [Skill 包與規則檔](#task-agent-skills) (14) · [深度研究 agent](#task-agent-research) (3)
-- **Agent 基礎設施** — [操作電腦／桌面／手機](#task-infra-computer-use) (7) · [操作瀏覽器](#task-infra-browser) (3) · [記憶](#task-infra-memory) (8) · [程式碼與脈絡搜尋](#task-infra-context) (3) · [沙盒與隔離](#task-infra-sandbox) (2) · [評測、可觀測性與訓練](#task-infra-eval) (5) · [通訊協定（AG-UI、ACP）](#task-infra-protocol) (2)
+- **Agent 本體** — [寫程式的 agent](#task-agent-coding) (10) · [個人／常駐助理](#task-agent-personal) (9) · [Harness 與 agent 框架](#task-agent-framework) (12) · [多 agent 協作與控制台](#task-agent-orchestration) (19) · [迴圈與工作流程](#task-agent-workflow) (6) · [Skill 包與規則檔](#task-agent-skills) (20) · [深度研究 agent](#task-agent-research) (4)
+- **Agent 基礎設施** — [操作電腦／桌面／手機](#task-infra-computer-use) (7) · [操作瀏覽器](#task-infra-browser) (4) · [記憶](#task-infra-memory) (9) · [程式碼與脈絡搜尋](#task-infra-context) (4) · [沙盒與隔離](#task-infra-sandbox) (3) · [評測、可觀測性與訓練](#task-infra-eval) (5) · [通訊協定（AG-UI、ACP）](#task-infra-protocol) (2)
 - **其他清單** — [其他精選清單](#task-meta-collection) (2)
 
 <a id="by-task"></a>
@@ -49,8 +49,10 @@
 | [Codex CLI](https://github.com/openai/codex) | CLI | 136.8k | 🟢 | ⌨️ | 在終端機執行的輕量寫程式 agent（OpenAI） |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | 應用程式 | 94.6k | 🟢 | — | OpenHands：AI 驅動的軟體開發平台 |
 | [openinterpreter](https://github.com/openinterpreter/openinterpreter) | CLI | 69.0k | 🟢 | ⌨️ | 給開放模型（如 Kimi、GLM）用的寫程式 agent |
+| [open-code-review](https://github.com/alibaba/open-code-review) | CLI | 59.6k | 🟢 | ⌨️ | 阿里內部實戰兩年的 AI code review CLI 開源版：讀 git diff 並由具工具呼叫能力的 agent 產出逐行審查意見 |
 | [Continue](https://github.com/continuedev/continue) | 應用程式 | 36.6k | 🟢 | — | 開源的寫程式 agent |
 | [prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | CLI | 23.0k | ⚪ | ⌨️ | 會自我改進的寫程式 agent，適合長時間自主任務 |
+| [jcode](https://github.com/1jehuang/jcode) | CLI | 22.7k | 🟢 | ⌨️ | 用 Rust 寫的高效能 coding agent harness，主打極低記憶體同時跑幾十個並行 agent 並內建 Swarm 協調 |
 | [dyad](https://github.com/dyad-sh/dyad) | 應用程式 | 22.5k | ⚪ | — | 本機、開源的 AI app 產生器，v0／Lovable／Bolt 的替代品 |
 | [opencomputer](https://github.com/diggerhq/opencomputer) | 應用程式 | 1.9k | 🟢 | — | 開源、更快的 Devin 替代品 |
 
@@ -100,8 +102,10 @@
 | [multica](https://github.com/multica-ai/multica) | 應用程式 | 58.4k | ⚪ | — | 人和寫程式 agent 一起當隊友的共用任務板（原始碼公開、可自架） |
 | [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | 外掛 | 41.1k | 🟢 | — | 以團隊為核心的 Claude Code 多 agent 協作 |
 | [AionUi](https://github.com/iOfficeAI/AionUi) | 應用程式 | 34.6k | 🟢 | — | 開源 24/7 協作 app，支援 OpenClaw、Hermes、Claude Code、Codex、OpenCode 等 20 多種 CLI agent |
+| [Paseo](https://github.com/getpaseo/paseo) | 應用程式 | 28.3k | 🟢 | ⌨️ | 從桌面、手機、網頁與 CLI 統一調度多個 coding agents（Claude Code、Codex、OpenCode 等）的控制介面 |
 | [happy](https://github.com/slopus/happy) | 應用程式 | 24.9k | 🟢 | — | 在一個 app 裡調度 Claude、Codex 與 Grok，沿用你已付費的訂閱 |
 | [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 應用程式 | 15.3k | 🟢 | — | 規劃、執行並監督一整隊 agent，從任務到合併 PR；桌面與手機版 |
+| [Worktrunk](https://github.com/max-sixty/worktrunk) | CLI | 13.1k | 🟢 | ⌨️ | 專為並行 AI coding agent 設計的 git worktree 管理 CLI，支援 hooks 與 copy-on-write 建置快取 |
 | [firstmate](https://github.com/kunchenguid/firstmate) | 應用程式 | 9.2k | 🟢 | — | 只跟一個 agent 對話，它帶一整組人完成工作 |
 | [openrig](https://github.com/mvschwarz/openrig) | 應用程式 | 9.0k | 🟢 | — | 用 Claude Code、Codex 與 Pi 組自己的 agent 網路：有角色、共享脈絡與各自負責的工作 |
 | [claude-squad](https://github.com/smtg-ai/claude-squad) | CLI | 8.9k | 🟡 | ⌨️ | 同時管理多個終端機 AI agent（Claude Code、Codex、OpenCode、Amp） |
@@ -133,12 +137,18 @@
 | [gstack](https://github.com/garrytan/gstack) | skill | 143.0k | 🟢 | 🤖 | Garry Tan 的 Claude Code 設定：23 個扮演 CEO、設計師、工程經理等角色的工具 |
 | [caveman](https://github.com/JuliusBrussee/caveman) | skill | 123.7k | 🟢 | 🤖 | 讓寫程式 agent 回答更短、工具輸出更小、省 token 的 skill 與本機代理 |
 | [agent-skills](https://github.com/addyosmani/agent-skills) | skill | 121.4k | 🟢 | 🤖 | 給寫程式 agent 的正式工程 skill 集 |
+| [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | skill | 88.6k | 🟢 | 🤖 | Cloudflare 開源的多階段資安稽核 skill：每個程式單元配唯讀 reviewer，再由獨立 checker 交叉驗證 |
+| [Craft Anything](https://github.com/storytold/craft-anything) | skill | 53.6k | 🟢 | 🤖⌨️ | 幫助 coding agent 理解既有軟體運作原理並重構打造自家版本的工具組 |
 | [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | 清單 | 41.2k | ⚪ | — | 提升 Cursor 體驗的自訂規則檔精選 |
+| [SkillSpector](https://github.com/NVIDIA/SkillSpector) | CLI | 30.0k | 🟢 | ⌨️ | NVIDIA 開源的 AI agent skill 安全掃描器，用來偵測漏洞、惡意模式與供應鏈風險 |
+| [planning-with-files](https://github.com/OthmanAdi/planning-with-files) | skill | 28.6k | 🟢 | 🤖 | Manus 風格的 Markdown 規劃 skill：強制 agent 把計畫、發現與進度寫進檔案，每輪自動重新注入上下文 |
 | [pm-skills](https://github.com/phuryn/pm-skills) | skill | 28.4k | 🟢 | 🤖 | 產品經理 skill 市集：100 多個 skill、指令與外掛，從探索到上市 |
 | [agents.md](https://github.com/agentsmd/agents.md) | 風格包 | 25.8k | 🟢 | — | AGENTS.md：指導寫程式 agent 的簡單開放格式 |
 | [Google Agent Skills](https://github.com/google/skills) | skill | 25.3k | 🟢 | 🤖 | Google 產品與技術的官方 agent skill |
+| [Jane Street agent_skills](https://github.com/janestreet/agent_skills) | skill | 20.2k | 🟢 | 🤖 | Jane Street 官方公開的 agent skills 合集 |
 | [Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | skill | 18.4k | 🟢 | 🤖 | 脈絡工程、多 agent 架構相關的 agent skill 合集 |
 | [Minimalist Entrepreneur skills](https://github.com/slavingia/skills) | skill | 11.3k | ⚪ | 🤖 | 依據《The Minimalist Entrepreneur》整理的創業 skill |
+| [skillshare](https://github.com/runkids/skillshare) | CLI | 3.8k | 🟢 | ⌨️ | 一行指令把 skills、agents、MCP 與 plugins 同步到所有 AI CLI 工具的管理 CLI |
 | [agent-master-skills](https://github.com/LeoYeAI/agent-master-skills) | 清單 | 2.2k | 🟢 | — | 2700 多個 agent skill 精選：AI、寫程式、行銷、設計、財務等 |
 | [AutoSkill](https://github.com/ECNU-ICALK/AutoSkill) | 框架 | 622 | ⚪ | 📚 | AutoSkill：從經驗中自我演化 skill 的終身學習（研究） |
 
@@ -147,6 +157,7 @@
 
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
+| [last30days-skill](https://github.com/mvanhorn/last30days-skill) | skill | 85.4k | 🟢 | 🤖 | /last30days 研究 skill：彙整過去 30 天 Reddit、X、YouTube、HN 與 GitHub 上的社群討論與趨勢 |
 | [DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | 框架 | 20.2k | 🟢 | 📚 | 通義 Deep Research：開源的深度研究 agent |
 | [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | 應用程式 | 15.0k | 🟢 | — | 從點子到論文的全自主研究 agent |
 | [omni-research](https://github.com/romanticamaj/omni-research) 🏠 | skill | 8 | 🟢 | 🤖 | Claude Code 的自主研究 skill：給主題就搜尋網路、查證來源並產出報告（Gary 製作） |
@@ -172,6 +183,7 @@
 
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
+| [agent-browser](https://github.com/vercel-labs/agent-browser) | CLI | 56.5k | 🟢 | ⌨️ | Vercel Labs 專為 AI agent 打造的瀏覽器自動化 CLI |
 | [jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 函式庫 | 24.8k | 🟢 | 📚 | 最快、最便宜的網頁 agent（browser-use） |
 | [dev-browser](https://github.com/SawyerHood/dev-browser) | skill | 6.8k | 🟢 | 🤖 | 讓 agent 能操作瀏覽器的 Claude skill |
 | [browser-agent](https://github.com/magnitudedev/browser-agent) | 框架 | 4.2k | 🟢 | 📚 | 開源、以視覺為主的瀏覽器 agent |
@@ -182,6 +194,7 @@
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
 | [claude-mem](https://github.com/thedotmack/claude-mem) | 外掛 | 120.7k | 🟢 | — | 跨 session 保存脈絡：記錄 agent 做過的事、壓縮後在下次載入 |
+| [Hindsight](https://github.com/hindsightai/hindsight) | 框架 | 74.5k | 🟢 | 🔌📚 | 會持續從互動中學習的 agent 記憶層，支援 MCP 與 API 整合 |
 | [mem0](https://github.com/mem0ai/mem0) | 函式庫 | 69.6k | 🟢 | 📚 | AI agent 的記憶層：可直接接上的記憶基礎設施 |
 | [OpenViking](https://github.com/volcengine/OpenViking) | 框架 | 43.0k | 🟡 | 📚 | 給 AI agent 的自我演化脈絡資料庫，整合記憶、知識 RAG 與 skill |
 | [agentmemory](https://github.com/rohitg00/agentmemory) | 函式庫 | 30.7k | 🟢 | 📚 | 給寫程式 agent 的持久記憶，以實際基準測試為依據 |
@@ -196,6 +209,7 @@
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
 | [codegraph](https://github.com/colbymchenry/codegraph) | MCP | 79.2k | 🟢 | 🔌 | 預先索引的程式碼知識圖，隨程式碼自動同步，供 Claude Code、Codex 等使用 |
+| [TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | 函式庫 | 9.4k | 🟢 | 📚 | Microsoft 開源的 coding agent 成本控制工具：讓 Claude Code／Codex 記住 repo 經驗，降低重複探索的 token 消耗 |
 | [mgrep](https://github.com/mixedbread-ai/mgrep) | CLI | 4.4k | 🟢 | ⌨️ | 在命令列語意搜尋一切：程式碼、圖片、PDF 等 |
 | [octocode](https://github.com/Muvon/octocode) | MCP | 530 | 🟢 | 🔌 | 給 AI agent 的結構化程式碼理解：語意搜尋、知識圖與內建 MCP 伺服器（Rust） |
 
@@ -205,6 +219,7 @@
 | 工具 | 類型 | ⭐ | 授權 | Agent | 用途 |
 |---|---|--:|:-:|:-:|---|
 | [NemoClaw](https://github.com/NVIDIA/NemoClaw) | 框架 | 23.1k | 🟢 | 📚 | 在 NVIDIA OpenShell 裡更安全地執行 Hermes、LangChain Deep Agents、OpenClaw 等 agent |
+| [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | 框架 | 18.5k | 🟢 | 🔌⌨️📚 | 可自架、快速且可擴充的 AI agent 隔離執行沙盒（支援 Kubernetes 與 MCP） |
 | [sandbox-runtime](https://github.com/anthropics/sandbox-runtime) | 函式庫 | 7.3k | 🟢 | 📚 | 在作業系統層限制任意程序檔案與網路存取的輕量沙盒（Anthropic） |
 
 <a id="task-infra-eval"></a>
@@ -277,4 +292,4 @@ Schema: [`schema/v3/tools.schema.json`](https://github.com/romanticamaj/awesome-
 
 清單資料與文字採 [CC0-1.0](LICENSE)。各專案有自己的授權，使用前請自行確認。
 
-<sub>Generated by `scripts/generate.py` from `data/` on 2026-11-30. Do not edit by hand.</sub>
+<sub>Generated by `scripts/generate.py` from `data/` on 2026-12-07. Do not edit by hand.</sub>

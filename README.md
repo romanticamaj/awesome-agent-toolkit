@@ -4,7 +4,7 @@
 
 **Coding agents, harnesses, skills and the infra under them: computer use, browsers, memory, sandboxes, evals.**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-101-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--11--30-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-116-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [繁體中文](README.zh-TW.md)
 
@@ -30,8 +30,8 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 <a id="want"></a>
 ## I want to…
 
-- **Agents** — [Coding agents](#task-agent-coding) (8) · [Personal / always-on assistants](#task-agent-personal) (9) · [Harnesses & agent frameworks](#task-agent-framework) (12) · [Multi-agent orchestration & control apps](#task-agent-orchestration) (17) · [Loops & workflows](#task-agent-workflow) (6) · [Skill packs & rules files](#task-agent-skills) (14) · [Deep-research agents](#task-agent-research) (3)
-- **Agent infrastructure** — [Computer](#task-infra-computer-use) (7) · [Browser use](#task-infra-browser) (3) · [Memory](#task-infra-memory) (8) · [Code & context search](#task-infra-context) (3) · [Sandboxes & isolation](#task-infra-sandbox) (2) · [Evals](#task-infra-eval) (5) · [Protocols (AG-UI](#task-infra-protocol) (2)
+- **Agents** — [Coding agents](#task-agent-coding) (10) · [Personal / always-on assistants](#task-agent-personal) (9) · [Harnesses & agent frameworks](#task-agent-framework) (12) · [Multi-agent orchestration & control apps](#task-agent-orchestration) (19) · [Loops & workflows](#task-agent-workflow) (6) · [Skill packs & rules files](#task-agent-skills) (20) · [Deep-research agents](#task-agent-research) (4)
+- **Agent infrastructure** — [Computer](#task-infra-computer-use) (7) · [Browser use](#task-infra-browser) (4) · [Memory](#task-infra-memory) (9) · [Code & context search](#task-infra-context) (4) · [Sandboxes & isolation](#task-infra-sandbox) (3) · [Evals](#task-infra-eval) (5) · [Protocols (AG-UI](#task-infra-protocol) (2)
 - **Meta** — [Other curated lists](#task-meta-collection) (2)
 
 <a id="by-task"></a>
@@ -49,8 +49,10 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [Codex CLI](https://github.com/openai/codex) | CLI | 136.8k | 🟢 | ⌨️ | Lightweight coding agent that runs in your terminal |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | app | 94.6k | 🟢 | — | 🙌 OpenHands: AI-Driven Development |
 | [openinterpreter](https://github.com/openinterpreter/openinterpreter) | CLI | 69.0k | 🟢 | ⌨️ | A coding agent for open models like Kimi K3.1 and GLM 5.3 |
+| [open-code-review](https://github.com/alibaba/open-code-review) | CLI | 59.6k | 🟢 | ⌨️ | Alibaba’s open-source AI code review CLI: reads git diffs and uses tool-using agents to produce line-by-line reviews. |
 | [Continue](https://github.com/continuedev/continue) | app | 36.6k | 🟢 | — | open-source coding agent |
 | [prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | CLI | 23.0k | ⚪ | ⌨️ | A self-improving RLM agent for coding workflows and long-running autonomous tasks. |
+| [jcode](https://github.com/1jehuang/jcode) | CLI | 22.7k | 🟢 | ⌨️ | High-performance Rust coding-agent harness designed to run dozens of headless agent sessions concurrently with minimal RAM and built-in Swarm coordination. |
 | [dyad](https://github.com/dyad-sh/dyad) | app | 22.5k | ⚪ | — | Local, open-source AI app builder — a v0 / Lovable / Replit / Bolt alternative. |
 | [opencomputer](https://github.com/diggerhq/opencomputer) | app | 1.9k | 🟢 | — | An open-source, faster Devin alternative |
 
@@ -100,8 +102,10 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [multica](https://github.com/multica-ai/multica) | app | 58.4k | ⚪ | — | Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable. |
 | [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | plugin | 41.1k | 🟢 | — | Teams-first Multi-agent orchestration for Claude Code |
 | [AionUi](https://github.com/iOfficeAI/AionUi) | app | 34.6k | 🟢 | — | Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it! |
+| [Paseo](https://github.com/getpaseo/paseo) | app | 28.3k | 🟢 | ⌨️ | Unified interface for orchestrating multiple coding agents (Claude Code, Codex, Copilot, OpenCode) from desktop, mobile, web, and CLI. |
 | [happy](https://github.com/slopus/happy) | app | 24.9k | 🟢 | — | Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for. |
 | [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | app | 15.3k | 🟢 | — | Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents. |
+| [Worktrunk](https://github.com/max-sixty/worktrunk) | CLI | 13.1k | 🟢 | ⌨️ | Git worktree management CLI built for parallel AI coding agent workflows, with hooks and copy-on-write build caching. |
 | [firstmate](https://github.com/kunchenguid/firstmate) | app | 9.2k | 🟢 | — | Talk to one agent. Ship with a crew. |
 | [openrig](https://github.com/mvschwarz/openrig) | app | 9.0k | 🟢 | — | Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work. |
 | [claude-squad](https://github.com/smtg-ai/claude-squad) | CLI | 8.9k | 🟡 | ⌨️ | Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp. |
@@ -133,12 +137,18 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [gstack](https://github.com/garrytan/gstack) | skill | 143.0k | 🟢 | 🤖 | Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA |
 | [caveman](https://github.com/JuliusBrussee/caveman) | skill | 123.7k | 🟢 | 🤖 | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. |
 | [agent-skills](https://github.com/addyosmani/agent-skills) | skill | 121.4k | 🟢 | 🤖 | Production-grade engineering skills for AI coding agents. |
+| [security-audit-skill](https://github.com/cloudflare/security-audit-skill) | skill | 88.6k | 🟢 | 🤖 | Cloudflare coding-agent skill for multi-phase security audits with independent read-only reviewers and cross-checked findings. |
+| [Craft Anything](https://github.com/storytold/craft-anything) | skill | 53.6k | 🟢 | 🤖⌨️ | Agent toolkit and workflow for understanding how any software works and crafting your own clean implementation. |
 | [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | list | 41.2k | ⚪ | — | 📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors |
+| [SkillSpector](https://github.com/NVIDIA/SkillSpector) | CLI | 30.0k | 🟢 | ⌨️ | Security scanner by NVIDIA for AI agent skills that detects vulnerabilities, prompt injections, and malicious patterns. |
+| [planning-with-files](https://github.com/OthmanAdi/planning-with-files) | skill | 28.6k | 🟢 | 🤖 | Manus-style Markdown planning skill for AI coding agents: persists plans, findings, and progress in files and re-injects state across turns. |
 | [pm-skills](https://github.com/phuryn/pm-skills) | skill | 28.4k | 🟢 | 🤖 | PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth. |
 | [agents.md](https://github.com/agentsmd/agents.md) | style pack | 25.8k | 🟢 | — | AGENTS.md — a simple, open format for guiding coding agents |
 | [Google Agent Skills](https://github.com/google/skills) | skill | 25.3k | 🟢 | 🤖 | Agent Skills for Google products and technologies |
+| [Jane Street agent_skills](https://github.com/janestreet/agent_skills) | skill | 20.2k | 🟢 | 🤖 | Official repository of agent skills published by Jane Street. |
 | [Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | skill | 18.4k | 🟢 | 🤖 | A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effe |
 | [Minimalist Entrepreneur skills](https://github.com/slavingia/skills) | skill | 11.3k | ⚪ | 🤖 | Based on The Minimalist Entrepreneur by Sahil Lavingia |
+| [skillshare](https://github.com/runkids/skillshare) | CLI | 3.8k | 🟢 | ⌨️ | CLI to sync skills, agents, MCP configs, and plugins across all AI CLI tools (Claude Code, Codex, etc.) with one command. |
 | [agent-master-skills](https://github.com/LeoYeAI/agent-master-skills) | list | 2.2k | 🟢 | — | 🧠 Curated collection of 2700+ best agent skills — AI, coding, marketing, design, finance and more. Harness-agnostic: works with Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, Hermes and any Agent S |
 | [AutoSkill](https://github.com/ECNU-ICALK/AutoSkill) | framework | 622 | ⚪ | 📚 | AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution |
 
@@ -147,6 +157,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
+| [last30days-skill](https://github.com/mvanhorn/last30days-skill) | skill | 85.4k | 🟢 | 🤖 | Agentic social research skill (/last30days) that gathers and synthesizes the last 30 days of discussions across Reddit, X, YouTube, HN, and GitHub. |
 | [DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | framework | 20.2k | 🟢 | 📚 | Tongyi Deep Research, the Leading Open-source Deep Research Agent |
 | [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | app | 15.0k | 🟢 | — | Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get a Paper. 🦞 |
 | [omni-research](https://github.com/romanticamaj/omni-research) 🏠 | skill | 8 | 🟢 | 🤖 | Autonomous research agent skill for Claude Code. Give it a topic, it searches the web, verifies sources, and produces structured research reports in background. |
@@ -172,6 +183,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
+| [agent-browser](https://github.com/vercel-labs/agent-browser) | CLI | 56.5k | 🟢 | ⌨️ | Browser automation CLI built by Vercel Labs specifically for AI agents. |
 | [jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | library | 24.8k | 🟢 | 📚 | Fastest and cheapest web agent |
 | [dev-browser](https://github.com/SawyerHood/dev-browser) | skill | 6.8k | 🟢 | 🤖 | A Claude Skill to give your agent the ability to use a web browser |
 | [browser-agent](https://github.com/magnitudedev/browser-agent) | framework | 4.2k | 🟢 | 📚 | Open-source, vision-first browser agent |
@@ -182,6 +194,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
 | [claude-mem](https://github.com/thedotmack/claude-mem) | plugin | 120.7k | 🟢 | — | Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Cla |
+| [Hindsight](https://github.com/hindsightai/hindsight) | framework | 74.5k | 🟢 | 🔌📚 | Self-improving agent memory layer that learns from interactions and integrates via MCP and API. |
 | [mem0](https://github.com/mem0ai/mem0) | library | 69.6k | 🟢 | 📚 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. |
 | [OpenViking](https://github.com/volcengine/OpenViking) | framework | 43.0k | 🟡 | 📚 | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. |
 | [agentmemory](https://github.com/rohitg00/agentmemory) | library | 30.7k | 🟢 | 📚 | #1 Persistent memory for AI coding agents based on real-world benchmarks |
@@ -196,6 +209,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
 | [codegraph](https://github.com/colbymchenry/codegraph) | MCP | 79.2k | 🟢 | 🔌 | Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% loca |
+| [TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | library | 9.4k | 🟢 | 📚 | Microsoft experience-driven black-box cost control for coding agents (Claude Code, Codex) that reuses repo experience to cut SWE-Bench token costs by 18–31%. |
 | [mgrep](https://github.com/mixedbread-ai/mgrep) | CLI | 4.4k | 🟢 | ⌨️ | A calm, CLI-native way to semantically grep everything, like code, images, pdfs and more. |
 | [octocode](https://github.com/Muvon/octocode) | MCP | 530 | 🟢 | 🔌 | Structural code intelligence for AI agents — semantic search, knowledge graphs, and a built-in MCP server in one Rust binary. Give Claude, Cursor, and any MCP client a deep understanding of your codeb |
 
@@ -205,6 +219,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
 | [NemoClaw](https://github.com/NVIDIA/NemoClaw) | framework | 23.1k | 🟢 | 📚 | Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference |
+| [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | framework | 18.5k | 🟢 | 🔌⌨️📚 | Self-hosted, fast, and extensible sandbox runtime for isolating AI agent execution (Kubernetes & MCP support). |
 | [sandbox-runtime](https://github.com/anthropics/sandbox-runtime) | library | 7.3k | 🟢 | 📚 | A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. |
 
 <a id="task-infra-eval"></a>
@@ -277,4 +292,4 @@ New tool? Open a [**New tool** issue](https://github.com/romanticamaj/awesome-hu
 
 List data and text: [CC0-1.0](LICENSE). Each listed project has its own license — check before use.
 
-<sub>Generated by `scripts/generate.py` from `data/` on 2026-11-30. Do not edit by hand.</sub>
+<sub>Generated by `scripts/generate.py` from `data/` on 2026-12-07. Do not edit by hand.</sub>
